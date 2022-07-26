@@ -1,1 +1,1 @@
- .
+Information for the package maintainers
