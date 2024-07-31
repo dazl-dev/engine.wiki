@@ -3,7 +3,7 @@ In order to publish new version of packages you have to do following:
 - pull latest changes
 - run following command in terminal from the root folder:
 ```
-yarn lerna version [patch|minor|major]
+npx lerna version [patch|minor|major]
 ```
 
 > NOTE: you will need a permissions to manage tags for repository in order to run this command
